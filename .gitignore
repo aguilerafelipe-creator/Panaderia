@@ -1,0 +1,8 @@
+# Ignorar carpetas de compilación
+build/
+nbproject/private/
+
+# Archivos generados automáticamente
+*.class
+*.jar
+*.log
